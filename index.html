@@ -151,12 +151,8 @@ function applyVue(){
 			$('.div-section').eq(1).attr( 'style', 'margin-top:100px !important' );
 			$('.div-section').eq(2).attr( 'style', 'margin-top:170px !important' );
 
+			$(".div-section").fadeThis();
 			
-			/*
-			$('.div-section').eq(0)[0].style.setProperty('margin-bottom', '100px', 'important');
-			$('.div-section').eq(1)[0].style.setProperty('margin-top', '100px', 'important');
-			$('.div-section').eq(2)[0].style.setProperty('margin-top', '200px', 'important');	
-			*/
 		},
 
 		methods:{
@@ -233,6 +229,6 @@ init(applyVue);
 	
 	
 </script>
-<script>$(".div-section").fadeThis();</script>
+
 </body>
 </html>
