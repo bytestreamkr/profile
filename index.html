@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Profile</title>
 <script src="https://code.jquery.com/jquery-1.11.3.js"></script>
+<script src="./jquery.fadethis.js"></script>	
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -149,6 +150,7 @@ function applyVue(){
 			$('.div-section').eq(0).attr( 'style', 'margin-bottom:100px !important' );	
 			$('.div-section').eq(1).attr( 'style', 'margin-top:100px !important' );
 			$('.div-section').eq(2).attr( 'style', 'margin-top:170px !important' );
+
 			
 			/*
 			$('.div-section').eq(0)[0].style.setProperty('margin-bottom', '100px', 'important');
@@ -227,6 +229,10 @@ async function init(callback) {
 }
 
 init(applyVue);
+
+	
+	
 </script>
+<script>$(window).fadeThis();</script>
 </body>
 </html>
