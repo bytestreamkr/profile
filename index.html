@@ -74,18 +74,12 @@
     }
   </style>	
 	
+<script src="./loading-spinner.js"></script>
 <script>
-    
-    const frames = ['│', '╱', '―', '╲']; 
-	//const frames = ['↑','↗','→','↘','↓','↙','←','↖']; 
-    let index = 0;
-    const spinnerElement = document.getElementById('loading_spinner');
-
-    setInterval(() => {
-      spinnerElement.textContent = frames[index];
-      index = (index + 1) % frames.length;
-    }, 100);
-  </script>
+$(document).ready(function(){
+	$(".section-detail").addClass("font-italic");
+});
+</script>
 	
 <div id="app" class="container" style="display:none;">
 <div class="row mt-5 div-section">
